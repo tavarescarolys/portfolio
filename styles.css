@@ -1464,3 +1464,8 @@ main:focus { outline: none; }
 .legal li { position: relative; padding-left: 26px; }
 .legal li::before { content: ""; position: absolute; left: 4px; top: 0.7em; width: 8px; height: 8px; background: #D11317; transform: rotate(45deg); }
 .legal li strong { color: var(--text-strong); }
+
+/* ---- Troca de idioma (PT | EN) ---- */
+.nav-links a.lang-switch { padding: 4px 10px; border: 1px solid rgba(214, 214, 214, 0.4); border-radius: 999px; font-size: 12px; letter-spacing: 0.1em; }
+.nav-links a.lang-switch:hover, .nav-links a.lang-switch:focus-visible { border-color: rgba(214, 214, 214, 0.85); }
+@media (max-width: 900px) { .nav-links a.lang-switch { align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; } }
